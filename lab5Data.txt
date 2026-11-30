@@ -1,0 +1,71 @@
+### ex1
+
+
+[23720] ex1@127.0.0.1
+  reduceSum(int *, int *, int) (16384, 1, 1)x(512, 1, 1), Context 1, Stream 7, Device 0, CC 8.7
+    Section: GPU Speed Of Light Throughput
+    ----------------------- ----------- ------------
+    Metric Name             Metric Unit Metric Value
+    ----------------------- ----------- ------------
+    SM Frequency                    Mhz       347,60
+    Elapsed Cycles                cycle   17 100 726
+    Memory Throughput                 %         9,14
+    Duration                         ms        49,20
+    L1/TEX Cache Throughput           %         9,19
+    L2 Cache Throughput               %         3,86
+    SM Active Cycles              cycle   17 020 589
+    Compute (SM) Throughput           %        71,44
+    ----------------------- ----------- ------------
+
+    OPT   Compute is more heavily utilized than Memory: Look at the Compute Workload Analysis section to see what the   
+          compute pipelines are spending their time doing. Also, consider whether any computation is redundant and      
+          could be reduced or moved to look-up tables.                                                                  
+
+    Section: Launch Statistics
+    -------------------------------- --------------- ---------------
+    Metric Name                          Metric Unit    Metric Value
+    -------------------------------- --------------- ---------------
+    Block Size                                                   512
+    Function Cache Configuration                     CachePreferNone
+    Grid Size                                                 16 384
+    Registers Per Thread             register/thread              19
+    Shared Memory Configuration Size           Kbyte           16,38
+    Driver Shared Memory Per Block       Kbyte/block            1,02
+    Dynamic Shared Memory Per Block      Kbyte/block            4,10
+    Static Shared Memory Per Block        byte/block               0
+    # SMs                                         SM               8
+    Threads                                   thread       8 388 608
+    Uses Green Context                                             0
+    Waves Per SM                                              682,67
+    -------------------------------- --------------- ---------------
+
+    Section: Occupancy
+    ------------------------------- ----------- ------------
+    Metric Name                     Metric Unit Metric Value
+    ------------------------------- ----------- ------------
+    Block Limit SM                        block           16
+    Block Limit Registers                 block            5
+    Block Limit Shared Mem                block            3
+    Block Limit Warps                     block            3
+    Theoretical Active Warps per SM        warp           48
+    Theoretical Occupancy                     %          100
+    Achieved Occupancy                        %        96,30
+    Achieved Active Warps Per SM           warp        46,22
+    ------------------------------- ----------- ------------
+
+    Section: GPU and Memory Workload Distribution
+    -------------------------- ----------- -------------
+    Metric Name                Metric Unit  Metric Value
+    -------------------------- ----------- -------------
+    Average L1 Active Cycles         cycle    17 020 589
+    Total L1 Elapsed Cycles          cycle   136 910 912
+    Average L2 Active Cycles         cycle 13 793 057,25
+    Total L2 Elapsed Cycles          cycle    70 128 376
+    Average SM Active Cycles         cycle    17 020 589
+    Total SM Elapsed Cycles          cycle   136 910 912
+    Average SMSP Active Cycles       cycle 17 104 087,22
+    Total SMSP Elapsed Cycles        cycle   547 643 648
+    -------------------------- ----------- -------------
+
+    WRN   The optional metric dram__cycles_active.avg could not be found. Collecting it as an additional metric could   
+          enable the rule to provide more guidance.                                                                     
